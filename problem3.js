@@ -13,7 +13,7 @@ if(lastDay>= 3 && lastDay <= 30){
             console.log(i+" - rest");   
         }
 
-    };
+    }; 
 }
 
 
