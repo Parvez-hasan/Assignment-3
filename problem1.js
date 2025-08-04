@@ -2,6 +2,7 @@
 /** Problem -01 ( Divide the Asset ) **/
 var area = 100;
 
+//my code here
 var result = area / 2;
     console.log(result);
 

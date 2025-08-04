@@ -1,9 +1,10 @@
 
 /** Problem -02 ( Cycle or Laptop ) **/
 
-var money = 45000;
+var money = 10000;
+//my code here
 
-if(money >= 25000){
+if(money >= 45000){
 
     console.log("Laptop");
 } 
@@ -17,4 +18,4 @@ else if (money >= 10000){
  }
 
 
- 
+

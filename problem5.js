@@ -6,8 +6,11 @@ var student= {
     roll: 1014 ,
     department: "cse" }
 
+//my code here
+
   var info = student.name + student.roll + '.' + student.department + "@ph.ac.bd";
  console.log(info);
+ 
 
 //  monu info 
 var monu = { 
